@@ -43,20 +43,19 @@ venv\Scripts\activate
 
 ```bash
 pip install -r requirements.txt
+pip install uvicorn
 ```
 
 4. Zainicjalizuj bazę i wypełnij przykładowymi danymi:
 
 ```bash
 python -m app.seed
-# lub
-python app/seed.py
 ```
 
 5. Uruchom serwer FastAPI:
 
 ```bash
-uvicorn app.main:app --reload --port 8000
+python -m uvicorn app.main:app --reload --port 8000
 ```
 
 API dostępne pod: `http://localhost:8000`
