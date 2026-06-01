@@ -159,19 +159,4 @@ Weapon(name="x", category="y", year=xxxx, caliber="z", description="text")
 
 `http://localhost:3000` -> główna strona SZBD
 
----
 
-## Autorzy / podział pracy
-
-Projekt wykonany wspólnie przez cztery osoby:
-
-| Osoba             | Zadania wykonane                                                                                              |
-| ----------------- | ------------------------------------------------------------------------------------------------------------- |
-| Kacper Zagłoba    | Frontend: Inicjacja repo, podstawa stron i UI, stworzenie zamysłu, FastAPI i struktura projektu, README & docs|
-| Mateusz Kuśmierski| Backend: FastAPI, CRUD, SQLite, seedowanie bazy, struktura modeli i baz danych                                |
-| Maks Kocon        | Frontend: Dokumentacja, README, drobne poprawki UI, komentarze w kodzie, testowanie, FastAPI                  |
-| Dawid Brzeski     | Frontend: Zaawansowane sortowanie, filtrowanie po częściowych wartościach, edycja i usuwanie z listy          |
-
-Cały zespół pracował wmiarę równo, każdy dołożył coś od siebie, a przynajmniej to, co potrafił, a jeżeli nie potrafił czegoś zrobić, 
-to poradził sobie w inny sposób. 
----
